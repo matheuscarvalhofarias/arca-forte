@@ -4,6 +4,8 @@ Landing page da **Arca Forte**, clínica veterinária e pet shop em Águas Linda
 
 **Demo:** https://matheuscarvalhofarias.github.io/arca-forte/
 
+![Arca Forte](docs/screenshot.png)
+
 ## Stack
 
 - HTML semântico (`index.html`)
